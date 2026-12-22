@@ -1,0 +1,5 @@
+Dataset,Source_Records,Processed_Records,Records_Removed
+schools.csv,100,100,0
+students.csv,2000,2000,0
+teachers.csv,200,200,0
+activities.csv,300,300,0

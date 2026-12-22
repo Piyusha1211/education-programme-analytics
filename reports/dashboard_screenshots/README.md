@@ -1,0 +1,1 @@
+Save exported Power BI dashboard screenshots in this folder. Do not add screenshots containing real personal student data.\n

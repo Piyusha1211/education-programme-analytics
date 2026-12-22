@@ -1,0 +1,15 @@
+Data_Quality_Check,Result,Recommended_Action,Status
+Duplicate School IDs,0,Investigate duplicate master records; do not delete without source verification.,No issue detected
+Duplicate Student IDs,0,Investigate duplicate student records before removal.,No issue detected
+Duplicate Teacher IDs,0,Investigate duplicate teacher records before removal.,No issue detected
+Missing Student IDs,0,Trace missing identifiers to the source register.,No issue detected
+Missing Student School IDs,0,Trace missing school identifiers; do not guess.,No issue detected
+Invalid Student School ID References,0,Match against the Schools master list.,No issue detected
+Invalid Baseline Scores,0,Verify against original assessment records.,No issue detected
+Invalid Endline Scores,0,Verify against original assessment records.,No issue detected
+Assessments marked No,112,These are incomplete assessments; retain records but exclude from paired analysis when appropriate.,Review required
+Missing Assessment Status,0,Confirm status; do not assume completion.,No issue detected
+Schools with fewer than 20 student records,0,Investigate against the expected cohort size.,No issue detected
+Missing Programme Activity Records (expected 300),0,Check missing school-month submissions; row-count comparison alone does not identify duplicates.,No issue detected
+Duplicate school-month activity records,0,Investigate duplicate reporting periods.,No issue detected
+Missing activity field values,0,Investigate each missing field; zero is not the same as missing.,No issue detected
